@@ -10,14 +10,17 @@ const DIR = path.join(__dirname, 'data');
 const COHORT = path.join(__dirname, 'cohorts');
 if (!fs.existsSync(COHORT)) fs.mkdirSync(COHORT, { recursive: true });
 const sleep = (ms) => new Promise(r => setTimeout(r, ms));
-async function jget(url, tries = 3) {
+async function jget(url, tries = 5) {
   for (let i = 0; i < tries; i++) {
     try {
-      const res = await fetch(url, { headers: { 'x-cg-pro-api-key': KEY } });
-      if (res.status === 429) { await sleep(30000); continue; }
+      const ctrl = new AbortController();
+      const tm = setTimeout(() => ctrl.abort(), 45000);
+      const res = await fetch(url, { headers: { 'x-cg-pro-api-key': KEY }, signal: ctrl.signal });
+      clearTimeout(tm);
+      if (res.status === 429 || res.status === 408) { await sleep(10000 + i * 5000); continue; }
       if (!res.ok) throw new Error('HTTP ' + res.status);
       return await res.json();
-    } catch (e) { if (i === tries - 1) throw e; await sleep(2000); }
+    } catch (e) { if (i === tries - 1) throw e; await sleep(3000); }
   }
 }
 const DEXES = ['pump-fun','pumpswap','raydium','raydium-clmm','moonshot','meteora','meteora-dlmm-pro','meteora-dlmm','raydium-launchlab','letsbonk-fun','bags-fm','stonkfun','daos-fun','virtuals-solana','boop-fun','token-mill','memefun','clanker-solana','zora','heaven'];
