@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Solana Launchpad Survival</title>
+<style>
+body{font-family:-apple-system,Segoe UI,Roboto,sans-serif;background:#0d1117;color:#e6edf3;margin:0;padding:24px}
+h1{font-size:22px}h2{font-size:17px;margin-top:28px}
+.muted{color:#8b949e}.card{background:#161b22;border:1px solid #30363d;border-radius:8px;padding:16px;margin-top:12px}
+.big{font-size:34px;font-weight:700;color:#3fb950}.bad{color:#f85149}
+table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:7px 10px;text-align:left;border-bottom:1px solid #21262d}
+th{color:#8b949e;font-weight:600}
+.bar{height:8px;background:#f85149;border-radius:4px;display:inline-block;min-width:2px}
+.g{color:#3fb950}a{color:#58a6ff}
+.small{font-size:12px;color:#8b949e}
+</style></head><body>
+<h1>🐟 Solana Launchpad Survival</h1>
+<p class="small">Which launchpads make tokens that survive? A cohort study of new Solana liquidity pools.<br>
+Built for the Coingecko × Superteam Long Tail hackathon. Market data by <a href="https://coingecko.com">Coingecko API</a>. Generated 2026-12-05T17:25:46.360Z.</p>
+<div class="card">
+<span class="big bad">87.1%</span> <span class="muted">of pools created on 2026-12-04 were dead within ~48h</span> (101/116 sampled, zero volume in last 3h)
+</div>
+<h2>Death-time distribution (hours after launch)</h2>
+<div class="card">
+<table><tr><th>q10</th><th>q25</th><th>median</th><th>q75</th><th>q90</th></tr>
+<tr><td>0.2</td><td>0.4</td><td>1</td><td>4.4</td><td>16.8</td></tr></table>
+<p class="small">Half of all dead pools never traded beyond their first hour.</p>
+</div>
+<h2>Mortality by launchpad (2026-12-04 cohort)</h2>
+<div class="card"><table>
+<tr><th>Launchpad</th><th>Pools</th><th>Dead</th><th>Mortality</th><th></th><th>Median life (h)</th></tr>
+<tr><td>moonshot</td><td>15</td><td>15</td><td>100%</td><td><span class="bar" style="width:100px"></span></td><td>0.7</td></tr><tr><td>letsbonk-fun</td><td>15</td><td>15</td><td>100%</td><td><span class="bar" style="width:100px"></span></td><td>0.6</td></tr><tr><td>raydium-launchlab</td><td>11</td><td>11</td><td>100%</td><td><span class="bar" style="width:100px"></span></td><td>0.4</td></tr><tr><td>bags-fm</td><td>15</td><td>15</td><td>100%</td><td><span class="bar" style="width:100px"></span></td><td>0.8</td></tr><tr><td>raydium</td><td>15</td><td>12</td><td>80%</td><td><span class="bar" style="width:80px"></span></td><td>1.1</td></tr><tr><td>meteora-dlmm-pro</td><td>15</td><td>12</td><td>80%</td><td><span class="bar" style="width:80px"></span></td><td>6</td></tr><tr><td>meteora</td><td>15</td><td>11</td><td>73.3%</td><td><span class="bar" style="width:73.3px"></span></td><td>2.6</td></tr><tr><td>raydium-clmm</td><td>15</td><td>10</td><td>66.7%</td><td><span class="bar" style="width:66.7px"></span></td><td>6.7</td></tr>
+</table>
+<p class="small">Launchpad launches (Moonshot, LetsBonk, Bags.fm, LaunchLab) die fastest — median lifetime under 1 hour. Professional AMM pools (Raydium CLMM, Meteora) survive measurably longer.</p>
+</div>
+<h2>Tracked cohorts</h2>
+<div class="card"><table>
+<tr><th>Cohort date</th><th>Pools</th><th>Rechecks</th><th>Currently alive</th></tr>
+<tr><td>2026-12-04</td><td>116</td><td>1</td><td class="g">15</td></tr>
+</table>
+<p class="small">Cohorts are re-checked daily: alive = reserve_in_usd &gt; 0 or 24h volume &gt; 0. Updated automatically.</p>
+</div>
+<p class="small">Data: <a href="https://docs.coingecko.com/">Coingecko API</a> · Source: <a href="https://github.com/hiLainhi/solana-launchpad-survival">github.com/hiLainhi/solana-launchpad-survival</a></p>
+</body></html>
