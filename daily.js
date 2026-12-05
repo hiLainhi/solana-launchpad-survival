@@ -10,11 +10,11 @@ const DIR = path.join(__dirname, 'data');
 const COHORT = path.join(__dirname, 'cohorts');
 if (!fs.existsSync(COHORT)) fs.mkdirSync(COHORT, { recursive: true });
 const sleep = (ms) => new Promise(r => setTimeout(r, ms));
-async function jget(url, tries = 3) {
+async function jget(url, tries = 2) {
   for (let i = 0; i < tries; i++) {
     try {
       const ctrl = new AbortController();
-      const tm = setTimeout(() => ctrl.abort(), 30000);
+      const tm = setTimeout(() => ctrl.abort(), 15000);
       const res = await fetch(url, { headers: { 'x-cg-pro-api-key': KEY }, signal: ctrl.signal });
       clearTimeout(tm);
       if (res.status === 429 || res.status === 408) { await sleep(8000); continue; }
