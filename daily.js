@@ -10,52 +10,60 @@ const DIR = path.join(__dirname, 'data');
 const COHORT = path.join(__dirname, 'cohorts');
 if (!fs.existsSync(COHORT)) fs.mkdirSync(COHORT, { recursive: true });
 const sleep = (ms) => new Promise(r => setTimeout(r, ms));
-async function jget(url, tries = 5) {
+async function jget(url, tries = 3) {
   for (let i = 0; i < tries; i++) {
     try {
       const ctrl = new AbortController();
-      const tm = setTimeout(() => ctrl.abort(), 45000);
+      const tm = setTimeout(() => ctrl.abort(), 30000);
       const res = await fetch(url, { headers: { 'x-cg-pro-api-key': KEY }, signal: ctrl.signal });
       clearTimeout(tm);
-      if (res.status === 429 || res.status === 408) { await sleep(10000 + i * 5000); continue; }
+      if (res.status === 429 || res.status === 408) { await sleep(8000); continue; }
+      if (res.status >= 400 && res.status < 500) throw new Error('HTTP ' + res.status);
       if (!res.ok) throw new Error('HTTP ' + res.status);
       return await res.json();
-    } catch (e) { if (i === tries - 1) throw e; await sleep(3000); }
+    } catch (e) {
+      if (String(e.message).startsWith('HTTP ')) throw e; // client errors: fail fast, no retry
+      if (i === tries - 1) throw e;
+      await sleep(2000);
+    }
   }
 }
-const DEXES = ['pump-fun','pumpswap','raydium','raydium-clmm','moonshot','meteora','meteora-dlmm-pro','meteora-dlmm','raydium-launchlab','letsbonk-fun','bags-fm','stonkfun','daos-fun','virtuals-solana','boop-fun','token-mill','memefun','clanker-solana','zora','heaven'];
+const DEXES = ['pump-fun','pumpswap','raydium','raydium-clmm','moonshot','meteora','meteora-dlmm-pro','raydium-launchlab','letsbonk-fun','bags-fm','stonkfun','daos-fun','virtuals-solana','boop-fun','token-mill','memefun','clanker-solana','zora','heaven'];
 async function collectNewPools(today) {
   const rows = [];
   for (const dex of DEXES) {
     let got = 0, page = 1;
+    console.log('dex ' + dex);
     while (page <= 5) {
-      const j = await jget(`${MEGA}?networks=solana&dexes=${dex}&sort=pool_created_at_desc&per_page=20&page=${page}&include=base_token,quote_token,dex`);
-      const list = (j.data || []);
-      let found = 0;
-      for (const p of list) {
-        const created = p.attributes.pool_created_at || '';
-        if (created.startsWith(today)) { found++; rows.push(p); }
-      }
-      got += found;
-      if (found < list.length || !list.length) break; // older than today
-      page++;
-      await sleep(300);
+      try {
+        const j = await jget(`${MEGA}?networks=solana&dexes=${dex}&sort=pool_created_at_desc&per_page=20&page=${page}&include=base_token,quote_token,dex`);
+        const list = (j.data || []);
+        let found = 0;
+        for (const p of list) {
+          const created = p.attributes.pool_created_at || '';
+          if (created.startsWith(today)) { found++; rows.push(p); }
+        }
+        got += found;
+        if (found < list.length || !list.length) break; // older than today
+        page++;
+        await sleep(300);
+      } catch (e) { console.log('  dex-err ' + dex + ': ' + e.message); break; }
     }
     await sleep(300);
   }
   return rows;
 }
 function isAlive(pool) {
+  // strict activity definition: at least one trade in the last hour (h1 volume > 0)
   const a = pool.attributes || {};
-  const r = a.reserve_in_usd ? parseFloat(a.reserve_in_usd) : 0;
-  const v24 = a.volume_usd && a.volume_usd.h24 ? parseFloat(a.volume_usd.h24) : 0;
-  return r > 0 || v24 > 0;
+  const h1 = a.volume_usd && a.volume_usd.h1 ? parseFloat(a.volume_usd.h1) : 0;
+  return h1 > 0;
 }
 async function recheckCohorts(nowIso) {
   const files = fs.readdirSync(COHORT).filter(f => f.endsWith('.json'));
   for (const f of files) {
     const fp = path.join(COHORT, f);
-    const cohort = JSON.parse(fs.readFileSync(fp, 'utf8'));
+    const cohort = JSON.parse(fs.readFileSync(fp, 'utf8').replace(/^\uFEFF/, ''));
     let alive = 0, changed = 0;
     for (const entry of cohort.pools) {
       if (entry.status === 'dead') continue; // already dead, skip
@@ -66,7 +74,10 @@ async function recheckCohorts(nowIso) {
         entry.lastAlive = aliveNow;
         entry.lastChecked = nowIso;
         if (aliveNow) alive++;
-      } catch (e) { entry.checkErr = String(e.message).slice(0, 80); }
+      } catch (e) {
+        entry.checkErr = String(e.message).slice(0, 80);
+        if (String(e.message).includes('404')) { entry.lastAlive = false; entry.lastChecked = nowIso; } // delisted = dead
+      }
       await sleep(200);
     }
     cohort.rechecks = (cohort.rechecks || 0) + 1;
