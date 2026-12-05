@@ -77,6 +77,9 @@ ${data.cohorts.map(c => `<tr><td>${c.date}</td><td>${c.n}</td><td>${c.rechecks}<
 <p class="small">Data: <a href="https://docs.coingecko.com/">Coingecko API</a> · Source: <a href="https://github.com/hiLainhi/solana-launchpad-survival">github.com/hiLainhi/solana-launchpad-survival</a></p>
 </body></html>`;
 const outDir = path.join(__dirname, 'dashboard');
+const docsDir = path.join(__dirname, 'docs');
 if (!fs.existsSync(outDir)) fs.mkdirSync(outDir, { recursive: true });
+if (!fs.existsSync(docsDir)) fs.mkdirSync(docsDir, { recursive: true });
 fs.writeFileSync(path.join(outDir, 'index.html'), html);
+fs.writeFileSync(path.join(docsDir, 'index.html'), html);
 console.log('dashboard generated: ' + html.length + ' bytes, dexRows=' + dexRows.length + ', cohorts=' + cohorts.length);
