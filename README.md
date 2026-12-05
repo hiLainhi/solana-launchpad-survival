@@ -28,17 +28,23 @@ Data is attributed to Coingecko wherever shown, per the [attribution guide](http
 
 The study is built entirely on **Solana onchain data** served by the Coingecko API: liquidity pools, DEXes, token prices, and hourly OHLCV for tokens launched across Solana launchpads (Pump.fun, PumpSwap, Raydium, Raydium LaunchLab, Moonshot, Meteora, and more). The findings describe the Solana launch ecosystem's long-tail economics.
 
+## Demo
+
+- 3-minute demo video: <https://hilainhi.github.io/solana-launchpad-survival/demo.mp4>
+- Live dashboard: <https://hilainhi.github.io/solana-launchpad-survival/>
+
 ## Setup
 
 ```bash
 # Node 20+
 export COINGECKO_API_KEY=your_key_here        # .env.example pattern; never commit real keys
-node collect.js          # one-time: sample current pools per DEX
-node death.js            # per-pool hourly OHLCV -> death times (data/death-sample-*.json)
-node stats.js            # survival stats by DEX and by creation day
+node daily.js          # collect today's new pools + re-check all cohorts
+node death.js          # per-pool hourly OHLCV -> death times (data/death-sample-*.json)
+node stats.js          # survival stats by DEX and by creation day
+node gen-dash.js       # rebuild the static dashboard from cohorts/
 ```
 
-Outputs land in `data/`.
+Outputs land in `data/` and `cohorts/`.
 
 ## Findings so far (as of 6 Dec 2026)
 
