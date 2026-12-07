@@ -2,8 +2,8 @@
   "created": "2026-12-04",
   "createdAt": "2026-12-06T01:25:12.4315419+08:00",
   "source": "megafilter",
-  "rechecks": 3,
-  "updatedAt": "2026-12-05T19:56:30.570Z",
+  "rechecks": 5,
+  "updatedAt": "2026-12-07T00:30:03.561Z",
   "pools": [
     {
       "address": "6EXDxgBT2bi9UwQxxLBD5xz5NmZz7h93qs8FyKyqMyHn",
@@ -14,7 +14,8 @@
       "created": "2026-12-04T23:43:42Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "8w6NA8HmVfW44VRNYftUqR8XubcVmrYnUkcZpi5GCboP",
@@ -25,7 +26,8 @@
       "created": "2026-12-04T21:50:11Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "EswYYNmmyK9v761eia7KMGbCCXv2PgJFGvxkbqkPg824",
@@ -36,7 +38,8 @@
       "created": "2026-12-04T21:09:51Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "GPwPhatQtadusZzcK7ADqG3YrKZfnyjcAiC7p1iPpqsW",
@@ -47,7 +50,8 @@
       "created": "2026-12-04T20:07:51Z",
       "lastAlive": true,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "DR4Z4sZGKqX8wQ1Gx1nKrnCDD14vg7tFjojpTqhkbdhK",
@@ -58,7 +62,8 @@
       "created": "2026-12-04T18:53:28Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "7rYb1Crjbhqi3UwBjtJhFtVYkMFczcCMrRvCtWN5JzqE",
@@ -69,7 +74,8 @@
       "created": "2026-12-04T18:35:54Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "3MyjBE7vjBvKf728yhvw1D4ioCXs1ffZLcnZuwSN582Q",
@@ -80,7 +86,8 @@
       "created": "2026-12-04T17:21:28Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "2e63QiEv1K6393nx2STp4A7jgptWr8QXRJp9Cizw8yHZ",
@@ -91,7 +98,8 @@
       "created": "2026-12-04T16:52:57Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "6GPKn3zVkax1Ms5u7v7pUDQn8Yz7iJPfH1wJNy6pAJwY",
@@ -102,7 +110,8 @@
       "created": "2026-12-04T16:13:03Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "4M28wjtsARXamaLAW437Q1L4ZJkX2Uy2BCaaU7xBMjC3",
@@ -113,7 +122,8 @@
       "created": "2026-12-04T14:28:33Z",
       "lastAlive": true,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "7aoG3DiQVi1QNmg95tbRNrLeVfPFXCi7bQ6tpvZhYbou",
@@ -124,7 +134,8 @@
       "created": "2026-12-04T13:27:07Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "7AjXWr98p3nB575Cwpf1iym3LL9gagPgGMin2H9yQZYH",
@@ -135,7 +146,8 @@
       "created": "2026-12-04T12:00:24Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "EmiHpKhxgon1xYs2cdQHQEtqQzBFrfT8UBzXwZNEWM1t",
@@ -146,7 +158,8 @@
       "created": "2026-12-04T09:53:33Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "32tkxGtdZRVxc1zuU2aDm1rXnYcnUHC5Kz7yjTcygPGo",
@@ -157,7 +170,8 @@
       "created": "2026-12-04T07:46:39Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "8fz1WoC3PYGeUkBg96K8kevdnTEFGeE1WErc9CSm3uDq",
@@ -168,7 +182,8 @@
       "created": "2026-12-04T04:37:56Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "2oJUKKguznPCpu6pzgsHYbNLie3sb8vPbvGi93McTgf3",
@@ -179,7 +194,8 @@
       "created": "2026-12-04T23:29:25Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "BdgXxHw269qtf7DW6CvPH217hBiTowdMKYwr3taAjce5",
@@ -190,7 +206,8 @@
       "created": "2026-12-04T19:22:43Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "DxVjaAeUzjMUZdAq9b1sJFxG9HRcvn5PEnra8pVW8s94",
@@ -201,7 +218,8 @@
       "created": "2026-12-04T17:03:59Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "BmK3wREbpbNXqNjcRwtABuVaf9EkRBk1RpMw3Q94Udb9",
@@ -212,7 +230,8 @@
       "created": "2026-12-04T14:41:26Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "6pKp32qosWRNA5Y1BMtbr9xTtTaw8MspUSa9NdJJbSE5",
@@ -223,7 +242,8 @@
       "created": "2026-12-04T13:02:21Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "7FY5F5Q7sC4QYv9saEStXwwe2VLwZyMDF7bY7NRPeAEJ",
@@ -234,7 +254,8 @@
       "created": "2026-12-04T10:16:02Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "D3HxYGGh3QJoEZ3AEgeY2Q9hfrycJ2pvv6f28YeQ1JD3",
@@ -245,7 +266,8 @@
       "created": "2026-12-04T09:54:03Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "BW9VtQ9Ut3w9yA211CL2BqtzoppBQVQvQ5GUCwEB4f6s",
@@ -256,7 +278,8 @@
       "created": "2026-12-04T09:12:52Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "3d9LZyWgKZ57PxQ9vSGBozVv7etQzBEgy9XTT2s4MWYN",
@@ -267,7 +290,8 @@
       "created": "2026-12-04T08:47:01Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "2aFRSA4sLAeEW9YMxULb8VD7PErLiorJfiXfM3A1gNKN",
@@ -278,7 +302,8 @@
       "created": "2026-12-04T07:15:09Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "F3DmuJ13rbdtiEgPS3rbJDbbgPaV5vzs8FxFh4EprHDT",
@@ -289,7 +314,8 @@
       "created": "2026-12-04T05:39:39Z",
       "lastAlive": true,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "9NDsHEKh8GAJ9MkeGCCPZxFXXvp5tXNBdsNNmKFjvXcB",
@@ -300,7 +326,8 @@
       "created": "2026-12-04T05:16:04Z",
       "lastAlive": true,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "A6L4JUoJ1pQtJGFd2TjFemwSLnXU79Wz8NyCfo9NEuW1",
@@ -311,7 +338,8 @@
       "created": "2026-12-04T04:05:04Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "5s8Tg97SKYxn1bBfMogw8QDjo7Ud7xQoFtPfaqFQmYoJ",
@@ -322,7 +350,8 @@
       "created": "2026-12-04T02:52:53Z",
       "lastAlive": true,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "3PqXnwfqi37rDcwUzBEDb9DrkyokE2fEhEH8hYXb14pH",
@@ -333,7 +362,8 @@
       "created": "2026-12-04T01:46:52Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "HvN2x2ywzGiwbtqiVMGoo1shwCnzpHxq3eGH8RNBURd6",
@@ -344,7 +374,8 @@
       "created": "2026-12-04T23:27:01Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "35o4pA58G4swisHZKLBPzfFBVC28xZHtAGP1gScUR2mo",
@@ -355,7 +386,8 @@
       "created": "2026-12-04T22:36:56Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "HXdY8L3J4zMqPy7QWeM9aQBX6B4wr74MMR6os2KFQNgK",
@@ -366,7 +398,8 @@
       "created": "2026-12-04T20:30:09Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "9WyY7Esm8gtZmW7Z1ATmXrs6Z6Jzfvg1MPaJm9LoY9x8",
@@ -377,7 +410,8 @@
       "created": "2026-12-04T19:55:04Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "Dd8Dkzt3JYRyjSbs4NfxAAG5KRtjk6Xe8ehWCUDQNAFw",
@@ -388,7 +422,8 @@
       "created": "2026-12-04T18:44:29Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "9jmK7y8iyvaQdjW9Mb4CPiK9hhDJvMqT5DfGryVfGyJa",
@@ -399,7 +434,8 @@
       "created": "2026-12-04T17:33:26Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "2XrL7cJrCeNxGbRX7UYqppmeB56tqWLwEe2uCzwqU5C1",
@@ -410,7 +446,8 @@
       "created": "2026-12-04T17:23:00Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "HuAtqfdVJCm1XTX77tFdHGxuVk3DqQbMud1YZyXDA9oe",
@@ -421,7 +458,8 @@
       "created": "2026-12-04T15:42:13Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "GB8eYSxBLgQvbEzkagLWr3XZ6YrbtFtPSL7jc3w346kU",
@@ -432,7 +470,8 @@
       "created": "2026-12-04T15:35:01Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "FJvQpXv4WsB792n8TWAkuNq6MtE1AJZe6Sg37abBPjiJ",
@@ -443,7 +482,8 @@
       "created": "2026-12-04T09:33:37Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "49GdJvcKj8JctDsY3mXBfmYXowfbMBhmoNERJbTuxjXT",
@@ -454,7 +494,8 @@
       "created": "2026-12-04T08:18:54Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "C3PWL7Wu2XmhbfDzHMTq1AnQjmsjjMbYDgbzyzPeuPqy",
@@ -465,7 +506,8 @@
       "created": "2026-12-04T06:38:03Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "GgcDti2VRVpoxLvFnWqx6WkpLm71eDbfBaZGLApwmknE",
@@ -476,7 +518,8 @@
       "created": "2026-12-04T06:09:34Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "E5fB6XHeEjUxpbC2GqyuT8i4JCKHD7GLyy1fG8eo5Xik",
@@ -487,7 +530,8 @@
       "created": "2026-12-04T04:40:09Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "6yVzpFZ5F3cq7TEQR1LZjjmFpUFoJuvCq2KYkUA356J8",
@@ -498,7 +542,8 @@
       "created": "2026-12-04T03:34:15Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "B4C3MPQ7nFntJmnbijQAiqvYgvwhmTi88nSzXo6Z7RSp",
@@ -509,7 +554,8 @@
       "created": "2026-12-04T23:56:43Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "Huapfiscm4DKMZ2mTaykZLEUEfDBuXjWq4g8WHehuBHY",
@@ -520,7 +566,8 @@
       "created": "2026-12-04T22:45:09Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "FnMNxNoFSY1hHE7MoWzZxgxivE1hLUfjBYgsxwqckGY7",
@@ -531,7 +578,8 @@
       "created": "2026-12-04T21:23:47Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "7WsHyS5K8C4UDYApPdGuNxk1HZSbfLRNpSCsDyTC6kc2",
@@ -542,7 +590,8 @@
       "created": "2026-12-04T21:02:35Z",
       "lastAlive": true,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "27nYkbNEXuaGkQQ4Wps1ADkuQ7xJVZ7zjRkmvrFf8cxB",
@@ -553,7 +602,8 @@
       "created": "2026-12-04T19:00:27Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "E98wDmqPi4ZzN2fR8oH1hgnoNwWN3EQC4ioxm31kwmvx",
@@ -564,7 +614,8 @@
       "created": "2026-12-04T18:11:10Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "ScPgSknsGS1Ae4buwzD9E5RNa6L8g142NBhTYevGaWT",
@@ -575,7 +626,8 @@
       "created": "2026-12-04T17:46:27Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "UwaZxnShRZP28NW1sgPQ2kkybXLcq8CveKBssk7a6gk",
@@ -586,7 +638,8 @@
       "created": "2026-12-04T17:33:46Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "6P1B5K7Kwcsb7AXVzx96EEH4Udez5TTy9RvNUmutZEAz",
@@ -597,7 +650,8 @@
       "created": "2026-12-04T15:07:37Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "3Qhu6S63bLnh5CzbMcdpqiGTdStuvm6LBchMyzeBT5YH",
@@ -608,7 +662,8 @@
       "created": "2026-12-04T15:07:36Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "5GPndN7hsp82Ns2S6XHHRiyoUFyyxam9AKUVkTuvkNEP",
@@ -619,7 +674,8 @@
       "created": "2026-12-04T15:07:36Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "GpCinq9N5V2WNCiATdetsL99fZuFmRbMqHLCRrBME7gF",
@@ -630,7 +686,8 @@
       "created": "2026-12-04T14:31:15Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "H3snnsZ9BcS6AthjFacbdgjqHXwmekAcm2ksEj8anoWK",
@@ -641,7 +698,8 @@
       "created": "2026-12-04T07:55:29Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "8vPf32X1TWpSjFFdLRvvK9fZzqghbsuS2534fdeAv3aE",
@@ -652,7 +710,8 @@
       "created": "2026-12-04T04:36:53Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "6xVBazovnDLLyepeGWcD2eYvJX38Sutjy9m7DYcAr7Wa",
@@ -663,7 +722,8 @@
       "created": "2026-12-04T04:22:35Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "8hVgaeWkXQkbac6naCuwzede77aFkvFn1uzJdabQY2r7",
@@ -674,7 +734,8 @@
       "created": "2026-12-04T23:50:18Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "HvrvusEWsMJRom2YMjohHWQZWmufnhSMV7vKt2MNpXfU",
@@ -685,7 +746,8 @@
       "created": "2026-12-04T23:50:17Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "8h6GqXuR22jtpvtsVKZmeCEgXZQP2afUC75PuVc3ep1j",
@@ -696,7 +758,8 @@
       "created": "2026-12-04T23:50:02Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "C2FFKnXAcawzuW8oMCAmL7LuGS35KNzYa3ZottuPNbhP",
@@ -707,7 +770,8 @@
       "created": "2026-12-04T23:49:57Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "7WwAfRBVbgQhQfcfcLH72qzRe72tz5ZjQapFakfvRcmy",
@@ -718,7 +782,8 @@
       "created": "2026-12-04T23:47:54Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "ComNN43TDbUPfqc7VLMgASdEhXwR7SZbpsEkSV8R5amc",
@@ -729,7 +794,8 @@
       "created": "2026-12-04T23:42:34Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "4kfe547o4GPTLYSTkPkhv3BeerxH2htHReFZpN51nDD8",
@@ -740,7 +806,8 @@
       "created": "2026-12-04T23:41:00Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "Bv1MCM5PuyC9oRLYo8LPyDgznHEGxCTiUUqNDvjLv7zm",
@@ -751,7 +818,8 @@
       "created": "2026-12-04T23:39:50Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "CuHtHkwWhHMW84ynWnh8tTRVQHCLCAGdVGyfPJFrLBpw",
@@ -762,7 +830,8 @@
       "created": "2026-12-04T23:37:53Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "54S8rftTKU3HXTWt1Vk8hTiq4LxPZpSB6Sft9SmqFFqW",
@@ -773,7 +842,8 @@
       "created": "2026-12-04T23:36:08Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "BYjy157j1RFfhQZrTZLLgqNkb9nHBCgnDoiMAqFuGK9z",
@@ -784,7 +854,8 @@
       "created": "2026-12-04T23:35:56Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "ATWxMt7EyRjZf4XEzc9qyQ2KBVEzXBRaW6x63vNqwq5W",
@@ -795,7 +866,8 @@
       "created": "2026-12-04T23:57:16Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "7bphXYKBjMidNi2FcNroPrjgqZLXk63NBTstmZixafAb",
@@ -806,7 +878,8 @@
       "created": "2026-12-04T22:03:11Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "2KB5YSHf6kxT9ag78RfXjaCwS3TckqULnxS8pMdEuYg8",
@@ -817,7 +890,8 @@
       "created": "2026-12-04T21:20:00Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "B4n8GttbvK1rqEQyHgRiN5BfXwYUr9cbSustiqe5ZDTG",
@@ -828,7 +902,8 @@
       "created": "2026-12-04T18:52:10Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "2sVT8h7gZLzb79QhsedTFxAEBnXBwQDQ24kmNaG9DdkH",
@@ -839,7 +914,8 @@
       "created": "2026-12-04T17:02:09Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "iJDEK9z5DhJcUwCmwUGKqxZ2nB83fqQEDcf7JVVP2kS",
@@ -850,7 +926,8 @@
       "created": "2026-12-04T16:02:31Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "6HSebSNJzj1RqnMi3Zkg64vxiNQXxL43mu6S4C52okzz",
@@ -861,7 +938,8 @@
       "created": "2026-12-04T15:28:07Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "7JPX7f8szPPAof8M3L5WQLQJWj2dE2Daw8dLTBKfiWt8",
@@ -872,7 +950,8 @@
       "created": "2026-12-04T14:40:54Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "JByX3tt4n6zC1yPXhtpu8QPYwv4j9f6PRvxYEB9JwYjQ",
@@ -883,7 +962,8 @@
       "created": "2026-12-04T13:13:48Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "81MM1wcQL4jLBXE7Lh4kEHoUuwMVYPbXJDFfLpgdhmCE",
@@ -894,7 +974,8 @@
       "created": "2026-12-04T10:58:52Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "6tUZSgvTRVitxfVNtWurJ3s98ikfnoFdFwXGiBW8J2Sj",
@@ -905,7 +986,8 @@
       "created": "2026-12-04T09:20:48Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "Gg4VAkDvhtE7t1bdFZhs42wF7CefG2ESsbRz4Kyhis4Y",
@@ -916,7 +998,8 @@
       "created": "2026-12-04T06:22:45Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "B2pMjJ4W5W4WUvGoosX18McFN5tR3vhfSVSWRcZNmigy",
@@ -927,7 +1010,8 @@
       "created": "2026-12-04T05:26:13Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "HtE9R7KM943UZNGQSZVkwTaUQmcz6Nfz59CgAnzSgrZF",
@@ -938,7 +1022,8 @@
       "created": "2026-12-04T05:26:13Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "C9uZ6r55YFeXPZCHjxGJu8d5RLEtogYWye7cyye6ZUhm",
@@ -949,7 +1034,8 @@
       "created": "2026-12-04T04:47:35Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "EcmVLrmXnERX91D7LwoosfF7uzymrD2XDag2yD7U2kx1",
@@ -960,7 +1046,8 @@
       "created": "2026-12-04T23:58:13Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "HhXT5smvrHi7S3PM18D62jBycJnQNo8aGGpSv2ajQU22",
@@ -971,7 +1058,8 @@
       "created": "2026-12-04T23:28:12Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "HySPiPBxwrHUDZh2kh3dkcnvz2fJwgwaqWuzMSmTC2E1",
@@ -982,7 +1070,8 @@
       "created": "2026-12-04T22:55:07Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "87GeuJihRzBnvcEwc7eUaVYfpRhuDSGKz7h5NPD1vwpr",
@@ -993,7 +1082,8 @@
       "created": "2026-12-04T22:11:51Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "B8MX7fCxiF6qsEw2pZBdFWeWjoaGN8jZsWroZVuHUXQx",
@@ -1004,7 +1094,8 @@
       "created": "2026-12-04T17:59:05Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "2xSmghgXpAz76FBpy1NNgtoYWy3SirhEZT6c3awVUiec",
@@ -1015,7 +1106,8 @@
       "created": "2026-12-04T17:46:26Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "7R35Yk8oPBoPdkaftNP2zXQgLFne8AT3rrxHewbMyGVL",
@@ -1026,7 +1118,8 @@
       "created": "2026-12-04T17:33:42Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "2q7HW17hwHaFP49wSW3CKZBfNGY5ULnQ8vBtyYggMqM1",
@@ -1037,7 +1130,8 @@
       "created": "2026-12-04T17:18:39Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "GTi3PokRcRgJfSs2AKhc1Cn1quoGzgciJUPmjU6yGrpa",
@@ -1048,7 +1142,8 @@
       "created": "2026-12-04T15:49:05Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "BEvC8mvGoK5ZDRqyWPeFFV8z4Bz7DtUQJGPd3zY2Xt57",
@@ -1059,7 +1154,8 @@
       "created": "2026-12-04T14:13:42Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "2y1X3hCZp3y3zB7PMCgbnHL1sZUA87UzLqeqsW9wyHZd",
@@ -1070,7 +1166,8 @@
       "created": "2026-12-04T13:18:47Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "3gFhQp6H1WeoY6so9AJ42YPzVaPSiSjtyiXqCbkB9ZRB",
@@ -1081,7 +1178,8 @@
       "created": "2026-12-04T12:55:17Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "4YHy4gDkdMpvxCBhU1mSSXYzGpvSE6ckychgBCeEzWk4",
@@ -1092,7 +1190,8 @@
       "created": "2026-12-04T10:26:10Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "cx3Nd812ijky6491gn2UbLpU1WKLosTBYKtHNwXQcpC",
@@ -1103,7 +1202,8 @@
       "created": "2026-12-04T10:00:08Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "5QunqM8eDLLWXQXgYoRync3e911GxUsoVJLPTdzShjBn",
@@ -1114,7 +1214,8 @@
       "created": "2026-12-04T06:31:42Z",
       "lastAlive": true,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "9ytBLxiHxdVzjaXkpvoio2wVD2c3riT7xEMT58uHY2za",
@@ -1125,7 +1226,8 @@
       "created": "2026-12-04T23:03:23Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "65XDaEwdVYHxPQNwFPi6Dk8zYinvz2YS7F3k2vHEP2Ta",
@@ -1136,7 +1238,8 @@
       "created": "2026-12-04T22:14:04Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "8kYUvJN1nCVr8B214Snapqc1WMgmdiN3BnZ5NsxkK18G",
@@ -1147,7 +1250,8 @@
       "created": "2026-12-04T21:50:57Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "3E9npR1NhBRtws9g41Z8JUhBS6TQ7vRyqhMH4E4G6SeJ",
@@ -1158,7 +1262,8 @@
       "created": "2026-12-04T21:08:56Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "hPBfvJadypDWQqvL6ic8J1oLBvrLRbTc1YqFfT6WHic",
@@ -1169,7 +1274,8 @@
       "created": "2026-12-04T20:25:40Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "AJEy8N47KBaEQWK4S3Z9PjGYE6fRz2V1TLPDLpMwLaae",
@@ -1180,7 +1286,8 @@
       "created": "2026-12-04T19:18:32Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "DuozXZp6A7UpxDdwkqjkkS4BLvZ6HFAnxeGkyfR2bWNf",
@@ -1191,7 +1298,8 @@
       "created": "2026-12-04T18:04:29Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "223mrjd9rZYXs64Yw1GjciXQq31EdKFzSKCBCe9FdpT2",
@@ -1202,7 +1310,8 @@
       "created": "2026-12-04T17:13:15Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "92E3kcxDT6YHYLZ1j3qr4UByGXn7hB4Xo42HYzRZkSD4",
@@ -1213,7 +1322,8 @@
       "created": "2026-12-04T16:35:30Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "FxDPSD5USR3XiiVYKz1Z7Y2RB12k9D4esfxiVx2sNMzG",
@@ -1224,7 +1334,8 @@
       "created": "2026-12-04T15:56:39Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "8Tnytie28XaS9HMz7Tr5iUmG5wPyEruKHBiLRT93kF5P",
@@ -1235,7 +1346,8 @@
       "created": "2026-12-04T15:22:43Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "2WYbhSDrE9vwLcM9AJG4fFiYqfZzQeR58E4XZcmuF5tZ",
@@ -1246,7 +1358,8 @@
       "created": "2026-12-04T14:19:14Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "QMzgZKyvZc6ruNTFPxmUj8fbCbRLaugLfTiNcCqnqvq",
@@ -1257,7 +1370,8 @@
       "created": "2026-12-04T13:21:19Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "7dU47YtMxaWvimCC2MEvq4kFk7z4o7ezgtMGcS2CeMCt",
@@ -1268,7 +1382,8 @@
       "created": "2026-12-04T12:39:06Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     },
     {
       "address": "FkcqyYTDz4bRx8hMC9xuuxeviTig8Zo4LzzQKuKbMgLT",
@@ -1279,7 +1394,8 @@
       "created": "2026-12-04T11:37:03Z",
       "lastAlive": false,
       "lastChecked": "2026-12-05T19:56:30.570Z",
-      "status": "tracking"
+      "status": "tracking",
+      "checkErr": "fetch failed"
     }
   ]
 }
