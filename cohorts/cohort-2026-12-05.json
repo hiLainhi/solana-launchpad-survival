@@ -3383,9 +3383,9 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T18:02:13Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-05T19:56:30.570Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
-      "checkErr": "fetch failed"
+      "checkErr": "HTTP 404"
     },
     {
       "address": "solana_947Vz4m4KTQ5m6fbqiCjfFBMxGRmrNKk35GSmDvGznmp",
@@ -3395,9 +3395,9 @@
       "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "created": "2026-12-05T16:31:51Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-05T19:56:30.570Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
-      "checkErr": "fetch failed"
+      "checkErr": "HTTP 404"
     },
     {
       "address": "solana_7VJCaxJ4afb5LyDrmNZLFRQF5NqhaLc3FFg3tatvHATR",
@@ -3407,9 +3407,9 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T14:09:51Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-05T19:56:30.570Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
-      "checkErr": "fetch failed"
+      "checkErr": "HTTP 404"
     },
     {
       "address": "solana_E9mKhpj1uk6KfrXkUvxSh4AWbtZ25nMy59otLZE8GqQS",
@@ -3419,9 +3419,9 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T14:05:00Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-05T19:56:30.570Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
-      "checkErr": "fetch failed"
+      "checkErr": "HTTP 404"
     },
     {
       "address": "solana_3MqWnw8ZzrEtQQyVYUVhpHd7bXEMypZHayj2jgpNNrLB",
@@ -3431,9 +3431,9 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T14:02:02Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-05T19:56:30.570Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
-      "checkErr": "fetch failed"
+      "checkErr": "HTTP 404"
     },
     {
       "address": "solana_GXcBSayex96LmiyRJZQkUeggUUDP65vgh8kSWvao5ofi",
@@ -3443,9 +3443,9 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T13:54:35Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-05T19:56:30.570Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
-      "checkErr": "fetch failed"
+      "checkErr": "HTTP 404"
     },
     {
       "address": "solana_Gg7WCKGShgUWAuNPAP1f2FUeM7ScZaaEjULspfvFBGfL",
@@ -3455,9 +3455,9 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T13:40:40Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-05T19:56:30.570Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
-      "checkErr": "fetch failed"
+      "checkErr": "HTTP 404"
     },
     {
       "address": "solana_46A5Eev3HMpvGvNn343Hc1Q6qGtBrLLiy3iKVe2Rr8ZH",
@@ -3467,9 +3467,9 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T13:32:32Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-05T19:56:30.570Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
-      "checkErr": "fetch failed"
+      "checkErr": "HTTP 404"
     },
     {
       "address": "solana_GTP4qcAMXoWzxC7rE7rmSHw5jW5hYpQxvoLjhYegqizd",
@@ -3479,9 +3479,9 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T13:29:23Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-05T19:56:30.570Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
-      "checkErr": "fetch failed"
+      "checkErr": "HTTP 404"
     },
     {
       "address": "solana_GcrNmrrenLjoagRCDTnLxW4QfPcX1YrRHUqy8iwC7rRo",
@@ -3491,7 +3491,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T13:27:36Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -3503,7 +3503,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T13:23:39Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -3515,7 +3515,7 @@
       "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "created": "2026-12-05T12:41:24Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -3527,7 +3527,7 @@
       "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "created": "2026-12-05T12:37:59Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -3539,7 +3539,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T11:51:02Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -3551,7 +3551,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T11:34:48Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -3563,7 +3563,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T10:10:42Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -3575,7 +3575,7 @@
       "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "created": "2026-12-05T09:27:58Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -3587,7 +3587,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T09:19:46Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -3599,7 +3599,7 @@
       "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "created": "2026-12-05T09:15:20Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -3611,7 +3611,7 @@
       "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "created": "2026-12-05T09:09:28Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -3623,7 +3623,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T08:48:39Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -3635,7 +3635,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T08:04:32Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -3647,7 +3647,7 @@
       "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "created": "2026-12-05T07:39:18Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -3659,7 +3659,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T07:33:45Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -3671,7 +3671,7 @@
       "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "created": "2026-12-05T07:30:01Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -3683,7 +3683,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T07:05:09Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -3695,7 +3695,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T06:53:45Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -3707,7 +3707,7 @@
       "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "created": "2026-12-05T06:21:43Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -3719,7 +3719,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T06:10:32Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -3731,7 +3731,7 @@
       "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "created": "2026-12-05T05:48:22Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -3743,7 +3743,7 @@
       "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "created": "2026-12-05T05:47:22Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -3755,7 +3755,7 @@
       "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "created": "2026-12-05T05:35:17Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -3767,7 +3767,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T05:25:32Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -3779,7 +3779,7 @@
       "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "created": "2026-12-05T04:43:03Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -3791,7 +3791,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T04:34:59Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -3803,7 +3803,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T04:27:28Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -3815,7 +3815,7 @@
       "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "created": "2026-12-05T04:21:20Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -3827,7 +3827,7 @@
       "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "created": "2026-12-05T04:13:31Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -3839,7 +3839,7 @@
       "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "created": "2026-12-05T03:59:50Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -3851,7 +3851,7 @@
       "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "created": "2026-12-05T03:54:30Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -3863,7 +3863,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T03:54:14Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -3875,7 +3875,7 @@
       "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "created": "2026-12-05T03:41:44Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -3887,7 +3887,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T03:34:24Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -3899,7 +3899,7 @@
       "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "created": "2026-12-05T03:33:05Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -3911,7 +3911,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T03:18:53Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -3923,7 +3923,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T03:14:17Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -3935,7 +3935,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T02:51:56Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -3947,7 +3947,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T02:40:01Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -3959,7 +3959,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T01:35:44Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -3971,7 +3971,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T01:09:20Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -3983,7 +3983,7 @@
       "quote": "solana_HuAXPyDWDaMYFKuwQHpqL1oPnj93zdzWmtvFGzCeCUa7",
       "created": "2026-12-05T00:48:06Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -3995,7 +3995,7 @@
       "quote": "solana_HuAXPyDWDaMYFKuwQHpqL1oPnj93zdzWmtvFGzCeCUa7",
       "created": "2026-12-05T00:26:07Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4007,7 +4007,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T00:21:40Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4019,7 +4019,7 @@
       "quote": "solana_9fQdbtgJDvBXAX9QefbsSXBiEzMsv79ve4Lj7cbJeh2M",
       "created": "2026-12-05T00:21:06Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4031,7 +4031,7 @@
       "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "created": "2026-12-05T16:30:10Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4043,7 +4043,7 @@
       "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "created": "2026-12-05T15:22:45Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4055,7 +4055,7 @@
       "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "created": "2026-12-05T11:28:52Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4067,7 +4067,7 @@
       "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "created": "2026-12-05T04:52:48Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4079,7 +4079,7 @@
       "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "created": "2026-12-05T04:36:20Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4091,7 +4091,7 @@
       "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "created": "2026-12-05T02:26:14Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4103,7 +4103,7 @@
       "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "created": "2026-12-05T00:53:04Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4115,7 +4115,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T19:52:44Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4127,7 +4127,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T19:35:49Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4139,7 +4139,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T19:23:12Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4151,7 +4151,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T19:03:33Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4163,7 +4163,7 @@
       "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "created": "2026-12-05T19:02:34Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4175,7 +4175,7 @@
       "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "created": "2026-12-05T18:52:59Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4187,7 +4187,7 @@
       "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "created": "2026-12-05T18:39:42Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4199,7 +4199,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T18:31:38Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4211,7 +4211,7 @@
       "quote": "solana_C1mBfBoDkwWfd6uTFZp62ARHLjeVp3bDpCDMfMZtPngE",
       "created": "2026-12-05T18:21:31Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4223,7 +4223,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T18:18:55Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4235,7 +4235,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T18:16:53Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4247,7 +4247,7 @@
       "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "created": "2026-12-05T18:13:42Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4259,7 +4259,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T18:13:30Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4271,7 +4271,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T18:02:30Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4283,7 +4283,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T16:55:40Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4295,7 +4295,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T16:40:27Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4307,7 +4307,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T16:36:45Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4319,7 +4319,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T16:01:23Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4331,7 +4331,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T15:55:02Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4343,7 +4343,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T13:54:01Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4355,7 +4355,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T10:36:00Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4367,7 +4367,7 @@
       "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "created": "2026-12-05T08:25:20Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4379,7 +4379,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T08:24:57Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4391,7 +4391,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T08:23:33Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4403,7 +4403,7 @@
       "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "created": "2026-12-05T06:12:02Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4415,7 +4415,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T06:03:59Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4427,7 +4427,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T05:29:26Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4439,7 +4439,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T02:26:46Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4451,7 +4451,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T02:25:49Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4463,7 +4463,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T01:15:51Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4475,7 +4475,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T01:06:37Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4487,7 +4487,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T00:49:20Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4499,7 +4499,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T00:48:45Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4511,7 +4511,7 @@
       "quote": "solana_Ce2gx9KGXJ6C9Mp5b5x1sn9Mg87JwEbrQby4Zqo3pump",
       "created": "2026-12-05T00:10:57Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4523,7 +4523,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T19:12:58Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4535,7 +4535,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T18:16:12Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4547,7 +4547,7 @@
       "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "created": "2026-12-05T18:03:37Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4559,7 +4559,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T16:09:11Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4571,7 +4571,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T15:18:28Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4583,7 +4583,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T14:27:44Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4595,7 +4595,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T10:45:04Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4607,7 +4607,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T10:33:49Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4619,7 +4619,7 @@
       "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "created": "2026-12-05T09:24:09Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4631,7 +4631,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T08:41:26Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4643,7 +4643,7 @@
       "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "created": "2026-12-05T08:10:06Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4655,7 +4655,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T06:23:49Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4667,7 +4667,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T05:59:00Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4679,7 +4679,7 @@
       "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "created": "2026-12-05T05:51:29Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4691,7 +4691,7 @@
       "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "created": "2026-12-05T05:14:19Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4703,7 +4703,7 @@
       "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "created": "2026-12-05T04:49:18Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4715,7 +4715,7 @@
       "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "created": "2026-12-05T02:31:46Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4727,7 +4727,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T02:26:25Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4739,7 +4739,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T01:43:23Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4751,7 +4751,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T01:11:35Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4763,7 +4763,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T01:11:18Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4775,7 +4775,7 @@
       "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "created": "2026-12-05T01:06:13Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4787,7 +4787,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T01:03:58Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4799,7 +4799,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T00:48:16Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4811,7 +4811,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T00:47:50Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4823,7 +4823,7 @@
       "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "created": "2026-12-05T00:34:14Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4835,7 +4835,7 @@
       "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "created": "2026-12-05T00:30:30Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4847,7 +4847,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T00:15:27Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4859,7 +4859,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T00:10:52Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4871,7 +4871,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T00:04:33Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4883,7 +4883,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T19:56:39Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4895,7 +4895,7 @@
       "quote": "solana_WXMRyRZhsa19ety5erZhHg4N3xj3EVN92u94422teJp",
       "created": "2026-12-05T19:52:55Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4907,7 +4907,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T19:51:22Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4919,7 +4919,7 @@
       "quote": "solana_WXMRyRZhsa19ety5erZhHg4N3xj3EVN92u94422teJp",
       "created": "2026-12-05T19:51:03Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4931,7 +4931,7 @@
       "quote": "solana_WXMRyRZhsa19ety5erZhHg4N3xj3EVN92u94422teJp",
       "created": "2026-12-05T19:50:46Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4943,7 +4943,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T19:50:18Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4955,7 +4955,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T19:47:34Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4967,7 +4967,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T19:42:18Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4979,7 +4979,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T19:39:53Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -4991,7 +4991,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T19:39:25Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5003,7 +5003,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T19:34:25Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5015,7 +5015,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T19:29:25Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5027,7 +5027,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T19:27:00Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5039,7 +5039,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T19:23:45Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5051,7 +5051,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T19:16:56Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5063,7 +5063,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T19:15:06Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5075,7 +5075,7 @@
       "quote": "solana_QNTMzcEgmsTDz4wT7WPqRunJur6qWXUg4xDE2HWgC9M",
       "created": "2026-12-05T19:14:27Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5087,7 +5087,7 @@
       "quote": "solana_Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
       "created": "2026-12-05T19:14:17Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5099,7 +5099,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T19:14:01Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5111,7 +5111,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T19:03:55Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5123,7 +5123,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T19:01:45Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5135,7 +5135,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T18:55:52Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5147,7 +5147,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T18:55:03Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5159,7 +5159,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T18:54:17Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5171,7 +5171,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T18:49:37Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5183,7 +5183,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T18:46:07Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5195,7 +5195,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T18:44:18Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5207,7 +5207,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T18:36:00Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5219,7 +5219,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T18:34:54Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5231,7 +5231,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T18:34:22Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5243,7 +5243,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T18:32:36Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5255,7 +5255,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T18:29:56Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5267,7 +5267,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T18:26:41Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5279,7 +5279,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T18:23:22Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5291,7 +5291,7 @@
       "quote": "solana_Pre8AREmFPtoJFT8mQSXQLh56cwJmM7CFDRuoGBZiUP",
       "created": "2026-12-05T18:23:19Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5303,7 +5303,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T18:22:14Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5315,7 +5315,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T18:17:32Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5327,7 +5327,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T18:17:28Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5339,7 +5339,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T18:15:07Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5351,7 +5351,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T18:14:45Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5363,7 +5363,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T18:13:36Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5375,7 +5375,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T18:12:37Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5387,7 +5387,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T18:11:40Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5399,7 +5399,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T18:00:14Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5411,7 +5411,7 @@
       "quote": "solana_HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz",
       "created": "2026-12-05T17:55:41Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5423,7 +5423,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T17:51:24Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5435,7 +5435,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T17:50:51Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5447,7 +5447,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T17:45:11Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5459,7 +5459,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T17:44:34Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5471,7 +5471,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T17:41:21Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5483,7 +5483,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T17:41:10Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5495,7 +5495,7 @@
       "quote": "solana_QNTMzcEgmsTDz4wT7WPqRunJur6qWXUg4xDE2HWgC9M",
       "created": "2026-12-05T17:39:40Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5507,7 +5507,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T17:39:37Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5519,7 +5519,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T17:39:36Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5531,7 +5531,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T17:39:36Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5543,7 +5543,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T17:39:25Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5555,7 +5555,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T17:38:32Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5567,7 +5567,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T17:37:57Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5579,7 +5579,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T17:34:24Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5591,7 +5591,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T17:31:55Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5603,7 +5603,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T17:23:05Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5615,7 +5615,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T17:22:20Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5627,7 +5627,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T17:18:28Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5639,7 +5639,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T17:14:29Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5651,7 +5651,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T17:13:52Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5663,7 +5663,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T17:09:35Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5675,7 +5675,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T17:06:49Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5687,7 +5687,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T17:04:51Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5699,7 +5699,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T17:04:26Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5711,7 +5711,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T17:04:23Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5723,7 +5723,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T17:03:26Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5735,7 +5735,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T17:01:59Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5747,7 +5747,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T17:01:00Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5759,7 +5759,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T17:00:01Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5771,7 +5771,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T16:59:53Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5783,7 +5783,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T16:59:53Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5795,7 +5795,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T16:58:05Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5807,7 +5807,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T16:57:56Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5819,7 +5819,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T16:57:29Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5831,7 +5831,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T16:56:27Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5843,7 +5843,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T16:55:58Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5855,7 +5855,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T16:55:40Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5867,7 +5867,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T16:55:00Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5879,7 +5879,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T16:49:34Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5891,7 +5891,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T16:46:16Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5903,7 +5903,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T16:44:37Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5915,7 +5915,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T16:43:55Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5927,7 +5927,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T16:35:39Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5939,7 +5939,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T16:35:00Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5951,7 +5951,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T16:19:40Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5963,7 +5963,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T16:18:15Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5975,7 +5975,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T16:12:33Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5987,7 +5987,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T16:11:59Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -5999,7 +5999,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T16:05:27Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6011,7 +6011,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T15:48:19Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6023,7 +6023,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T15:45:51Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6035,7 +6035,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T15:44:47Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6047,7 +6047,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T15:44:15Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6059,7 +6059,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T15:42:22Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6071,7 +6071,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T15:41:16Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6083,7 +6083,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T18:29:33Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6095,7 +6095,7 @@
       "quote": "solana_USD1ttGY1N17NEEHLmELoaybftRBUSErhqYiQzvEmuB",
       "created": "2026-12-05T18:03:04Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6107,7 +6107,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T17:31:00Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6119,7 +6119,7 @@
       "quote": "solana_3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
       "created": "2026-12-05T17:08:31Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6131,7 +6131,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T16:44:52Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6143,7 +6143,7 @@
       "quote": "solana_DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
       "created": "2026-12-05T16:42:33Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6155,7 +6155,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T15:58:22Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6167,7 +6167,7 @@
       "quote": "solana_3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
       "created": "2026-12-05T15:31:42Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6179,7 +6179,7 @@
       "quote": "solana_3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
       "created": "2026-12-05T14:14:50Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6191,7 +6191,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T14:14:50Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6203,7 +6203,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T14:10:47Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6215,7 +6215,7 @@
       "quote": "solana_3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
       "created": "2026-12-05T14:08:35Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6227,7 +6227,7 @@
       "quote": "solana_XsP7xzNPvEHS1m6qfanPUGjNmdnmsLKEoNAnHjdxxyZ",
       "created": "2026-12-05T14:07:40Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6239,7 +6239,7 @@
       "quote": "solana_3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
       "created": "2026-12-05T14:07:28Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6251,7 +6251,7 @@
       "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "created": "2026-12-05T13:32:16Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6263,7 +6263,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T12:36:56Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6275,7 +6275,7 @@
       "quote": "solana_DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
       "created": "2026-12-05T10:53:48Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6287,7 +6287,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T09:54:37Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6299,7 +6299,7 @@
       "quote": "solana_DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
       "created": "2026-12-05T07:22:08Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6311,7 +6311,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T06:52:54Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6323,7 +6323,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T05:52:54Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6335,7 +6335,7 @@
       "quote": "solana_E4Ap4icMLwKot8rkkTbq5JkS5kZxt5XCE3yfxbzYBjHx",
       "created": "2026-12-05T04:17:11Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6347,7 +6347,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T04:16:55Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6359,7 +6359,7 @@
       "quote": "solana_3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
       "created": "2026-12-05T04:05:27Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6371,7 +6371,7 @@
       "quote": "solana_DoGEV7LASBkQbibMc5k5vKnTZoMg423GpJ5QtJEGfm7R",
       "created": "2026-12-05T03:13:24Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6383,7 +6383,7 @@
       "quote": "solana_DoGEV7LASBkQbibMc5k5vKnTZoMg423GpJ5QtJEGfm7R",
       "created": "2026-12-05T03:13:03Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6395,7 +6395,7 @@
       "quote": "solana_3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
       "created": "2026-12-05T02:25:55Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6407,7 +6407,7 @@
       "quote": "solana_3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
       "created": "2026-12-05T02:25:52Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6419,7 +6419,7 @@
       "quote": "solana_3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
       "created": "2026-12-05T02:25:26Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6431,7 +6431,7 @@
       "quote": "solana_3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
       "created": "2026-12-05T01:47:44Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6443,7 +6443,7 @@
       "quote": "solana_3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
       "created": "2026-12-05T01:47:31Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6455,7 +6455,7 @@
       "quote": "solana_3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
       "created": "2026-12-05T01:47:30Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6467,7 +6467,7 @@
       "quote": "solana_3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
       "created": "2026-12-05T01:47:20Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6479,7 +6479,7 @@
       "quote": "solana_3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
       "created": "2026-12-05T01:47:05Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6491,7 +6491,7 @@
       "quote": "solana_3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
       "created": "2026-12-05T01:46:58Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6503,7 +6503,7 @@
       "quote": "solana_3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
       "created": "2026-12-05T01:46:56Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6515,7 +6515,7 @@
       "quote": "solana_DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
       "created": "2026-12-05T01:46:54Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6527,7 +6527,7 @@
       "quote": "solana_3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
       "created": "2026-12-05T01:46:43Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6539,7 +6539,7 @@
       "quote": "solana_3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
       "created": "2026-12-05T01:46:41Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6551,7 +6551,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T01:14:20Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6563,7 +6563,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T00:59:12Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6575,7 +6575,7 @@
       "quote": "solana_DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
       "created": "2026-12-05T00:47:11Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6587,7 +6587,7 @@
       "quote": "solana_DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
       "created": "2026-12-05T00:44:31Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6599,7 +6599,7 @@
       "quote": "solana_DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
       "created": "2026-12-05T00:44:02Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6611,7 +6611,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T00:44:00Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6623,7 +6623,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T00:40:10Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6635,7 +6635,7 @@
       "quote": "solana_DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
       "created": "2026-12-05T00:40:08Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6647,7 +6647,7 @@
       "quote": "solana_DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
       "created": "2026-12-05T00:39:52Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6659,7 +6659,7 @@
       "quote": "solana_DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
       "created": "2026-12-05T00:39:51Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6671,7 +6671,7 @@
       "quote": "solana_DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
       "created": "2026-12-05T00:39:51Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6683,7 +6683,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T00:39:51Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6695,7 +6695,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T00:28:10Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6707,7 +6707,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T00:15:09Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6719,7 +6719,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T19:41:48Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6731,7 +6731,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T19:31:49Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6743,7 +6743,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T19:21:34Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6755,7 +6755,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T19:11:40Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6767,7 +6767,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T19:00:25Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6779,7 +6779,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T18:58:29Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6791,7 +6791,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T18:51:57Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6803,7 +6803,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T18:47:58Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6815,7 +6815,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T18:42:40Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6827,7 +6827,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T18:38:18Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6839,7 +6839,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T18:34:36Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6851,7 +6851,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T18:28:10Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6863,7 +6863,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T18:13:24Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6875,7 +6875,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T18:03:23Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6887,7 +6887,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T17:54:33Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6899,7 +6899,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T17:22:11Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6911,7 +6911,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T17:06:07Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6923,7 +6923,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T16:56:33Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6935,7 +6935,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T16:46:47Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6947,7 +6947,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T16:18:11Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6959,7 +6959,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T15:45:25Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6971,7 +6971,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T15:34:28Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6983,7 +6983,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T15:32:44Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -6995,7 +6995,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T15:24:50Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7007,7 +7007,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T15:08:42Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7019,7 +7019,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T14:53:42Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7031,7 +7031,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T14:24:16Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7043,7 +7043,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T14:11:06Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7055,7 +7055,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T14:04:02Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7067,7 +7067,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T13:53:52Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7079,7 +7079,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T13:37:11Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7091,7 +7091,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T13:25:02Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7103,7 +7103,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T13:14:29Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7115,7 +7115,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T13:05:16Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7127,7 +7127,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T12:49:44Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7139,7 +7139,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T12:42:52Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7151,7 +7151,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T12:32:05Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7163,7 +7163,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T12:18:30Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7175,7 +7175,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T12:10:59Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7187,7 +7187,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T11:54:45Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7199,7 +7199,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T11:47:48Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7211,7 +7211,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T11:43:29Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7223,7 +7223,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T11:34:43Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7235,7 +7235,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T11:18:15Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7247,7 +7247,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T11:04:57Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7259,7 +7259,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T10:56:57Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7271,7 +7271,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T10:49:22Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7283,7 +7283,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T10:38:44Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7295,7 +7295,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T10:28:13Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7307,7 +7307,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T10:20:44Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7319,7 +7319,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T10:12:08Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7331,7 +7331,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T10:01:14Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7343,7 +7343,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T09:52:45Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7355,7 +7355,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T09:43:28Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7367,7 +7367,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T09:36:50Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7379,7 +7379,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T09:24:58Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7391,7 +7391,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T09:21:08Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7403,7 +7403,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T09:15:59Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7415,7 +7415,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T09:04:56Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7427,7 +7427,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T08:56:17Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7439,7 +7439,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T08:47:39Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7451,7 +7451,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T08:31:34Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7463,7 +7463,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T08:06:31Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7475,7 +7475,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T07:57:55Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7487,7 +7487,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T07:48:54Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7499,7 +7499,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T07:45:05Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7511,7 +7511,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T07:35:23Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7523,7 +7523,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T07:25:48Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7535,7 +7535,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T07:17:50Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7547,7 +7547,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T07:01:44Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7559,7 +7559,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T06:51:53Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7571,7 +7571,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T06:39:48Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7583,7 +7583,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T06:23:42Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7595,7 +7595,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T06:07:47Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7607,7 +7607,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T05:57:02Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7619,7 +7619,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T05:40:39Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7631,7 +7631,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T05:33:35Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7643,7 +7643,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T05:24:55Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7655,7 +7655,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T05:11:33Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7667,7 +7667,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T04:55:29Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7679,7 +7679,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T04:39:19Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7691,7 +7691,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T04:23:01Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7703,7 +7703,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T04:13:44Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7715,7 +7715,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T03:40:47Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7727,7 +7727,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T03:26:15Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7739,7 +7739,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T03:02:53Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7751,7 +7751,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T02:46:15Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7763,7 +7763,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T02:15:10Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7775,7 +7775,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T02:06:46Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7787,7 +7787,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T02:04:57Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7799,7 +7799,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T02:04:47Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7811,7 +7811,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T02:04:39Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7823,7 +7823,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T02:00:40Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7835,7 +7835,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T01:50:17Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7847,7 +7847,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T01:37:17Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7859,7 +7859,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T01:22:37Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7871,7 +7871,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T01:10:39Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7883,7 +7883,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T19:51:21Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7895,7 +7895,7 @@
       "quote": "solana_WXMRyRZhsa19ety5erZhHg4N3xj3EVN92u94422teJp",
       "created": "2026-12-05T19:50:22Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7907,7 +7907,7 @@
       "quote": "solana_2zCo6bUowJMvr89ajxuWsPadAqJ2F9akCkxumNsSdgsL",
       "created": "2026-12-05T19:50:01Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7919,7 +7919,7 @@
       "quote": "solana_WXMRyRZhsa19ety5erZhHg4N3xj3EVN92u94422teJp",
       "created": "2026-12-05T19:49:39Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7931,7 +7931,7 @@
       "quote": "solana_WXMRyRZhsa19ety5erZhHg4N3xj3EVN92u94422teJp",
       "created": "2026-12-05T19:49:01Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7943,7 +7943,7 @@
       "quote": "solana_CtzPWv73Sn1dMGVU3ZtLv9yWSyUAanBni19YWDaznnkn",
       "created": "2026-12-05T19:44:54Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7955,7 +7955,7 @@
       "quote": "solana_CcLd8HTAKLWtQHatqPwBQjtuCA72FNB9E1ckRTEzpump",
       "created": "2026-12-05T19:44:02Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7967,7 +7967,7 @@
       "quote": "solana_FgLfLhT3QoPWynZ53L3KUUsPhspWbdPUfMtmPfezXci6",
       "created": "2026-12-05T19:32:55Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7979,7 +7979,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T19:28:20Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -7991,7 +7991,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T19:19:49Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8003,7 +8003,7 @@
       "quote": "solana_SKRbvo6Gf7GondiT3BbTfuRDPqLWei4j2Qy2NPGZhW3",
       "created": "2026-12-05T19:17:16Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8015,7 +8015,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T19:15:48Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8027,7 +8027,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T19:15:42Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8039,7 +8039,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T19:15:10Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8051,7 +8051,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T19:14:23Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8063,7 +8063,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T19:12:03Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8075,7 +8075,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T19:11:17Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8087,7 +8087,7 @@
       "quote": "solana_SKRbvo6Gf7GondiT3BbTfuRDPqLWei4j2Qy2NPGZhW3",
       "created": "2026-12-05T19:07:44Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8099,7 +8099,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T19:06:20Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8111,7 +8111,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T19:05:41Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8123,7 +8123,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T18:59:58Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8135,7 +8135,7 @@
       "quote": "solana_QNTMzcEgmsTDz4wT7WPqRunJur6qWXUg4xDE2HWgC9M",
       "created": "2026-12-05T18:56:51Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8147,7 +8147,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T18:55:21Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8159,7 +8159,7 @@
       "quote": "solana_SKRbvo6Gf7GondiT3BbTfuRDPqLWei4j2Qy2NPGZhW3",
       "created": "2026-12-05T18:53:09Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8171,7 +8171,7 @@
       "quote": "solana_Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
       "created": "2026-12-05T18:48:27Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8183,7 +8183,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T18:43:26Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8195,7 +8195,7 @@
       "quote": "solana_Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw",
       "created": "2026-12-05T18:29:48Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8207,7 +8207,7 @@
       "quote": "solana_58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ",
       "created": "2026-12-05T18:07:15Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8219,7 +8219,7 @@
       "quote": "solana_QNTMzcEgmsTDz4wT7WPqRunJur6qWXUg4xDE2HWgC9M",
       "created": "2026-12-05T18:06:01Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8231,7 +8231,7 @@
       "quote": "solana_6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
       "created": "2026-12-05T17:59:29Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8243,7 +8243,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T17:53:32Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8255,7 +8255,7 @@
       "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "created": "2026-12-05T17:45:59Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8267,7 +8267,7 @@
       "quote": "solana_6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
       "created": "2026-12-05T17:36:07Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8279,7 +8279,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T17:31:28Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8291,7 +8291,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T17:30:07Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8303,7 +8303,7 @@
       "quote": "solana_DJTu7vi8norVzdVAffgvb39VP7wjKeTsgaMBJrzfxvoF",
       "created": "2026-12-05T16:41:40Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8315,7 +8315,7 @@
       "quote": "solana_6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
       "created": "2026-12-05T16:40:35Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8327,7 +8327,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T16:31:42Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8339,7 +8339,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T16:30:02Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8351,7 +8351,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T16:29:22Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8363,7 +8363,7 @@
       "quote": "solana_6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
       "created": "2026-12-05T16:28:29Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8375,7 +8375,7 @@
       "quote": "solana_Ce2gx9KGXJ6C9Mp5b5x1sn9Mg87JwEbrQby4Zqo3pump",
       "created": "2026-12-05T16:26:17Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8387,7 +8387,7 @@
       "quote": "solana_6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
       "created": "2026-12-05T16:24:41Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8399,7 +8399,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T16:22:56Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8411,7 +8411,7 @@
       "quote": "solana_XsqE9cRRpzxcGKDXj1BJ7Xmg4GRhZoyY1KpmGSxAWT2",
       "created": "2026-12-05T16:22:33Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8423,7 +8423,7 @@
       "quote": "solana_HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz",
       "created": "2026-12-05T16:17:19Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8435,7 +8435,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T16:16:15Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8447,7 +8447,7 @@
       "quote": "solana_4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
       "created": "2026-12-05T16:14:11Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8459,7 +8459,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T16:10:49Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8471,7 +8471,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T16:10:01Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8483,7 +8483,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T16:05:54Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8495,7 +8495,7 @@
       "quote": "solana_XsqE9cRRpzxcGKDXj1BJ7Xmg4GRhZoyY1KpmGSxAWT2",
       "created": "2026-12-05T16:04:16Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8507,7 +8507,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T16:00:49Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8519,7 +8519,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T15:59:09Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8531,7 +8531,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T15:58:01Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8543,7 +8543,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T15:57:57Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8555,7 +8555,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T15:57:54Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8567,7 +8567,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T15:57:50Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8579,7 +8579,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T15:57:36Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8591,7 +8591,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T15:56:33Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8603,7 +8603,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T15:56:13Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8615,7 +8615,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T15:56:02Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8627,7 +8627,7 @@
       "quote": "solana_EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
       "created": "2026-12-05T15:55:00Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8639,7 +8639,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T15:54:22Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8651,7 +8651,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T15:53:54Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8663,7 +8663,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T15:53:45Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8675,7 +8675,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T15:52:47Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8687,7 +8687,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T15:52:17Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8699,7 +8699,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T15:51:31Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8711,7 +8711,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T15:49:16Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8723,7 +8723,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T15:48:37Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8735,7 +8735,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T15:48:26Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8747,7 +8747,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T15:48:09Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8759,7 +8759,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T15:45:15Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8771,7 +8771,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T15:44:28Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8783,7 +8783,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T15:43:35Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8795,7 +8795,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T15:42:34Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8807,7 +8807,7 @@
       "quote": "solana_Xsv9hRk1z5ystj9MhnA7Lq4vjSsLwzL2nxrwmwtD3re",
       "created": "2026-12-05T15:28:38Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8819,7 +8819,7 @@
       "quote": "solana_4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
       "created": "2026-12-05T15:26:20Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8831,7 +8831,7 @@
       "quote": "solana_QNTMzcEgmsTDz4wT7WPqRunJur6qWXUg4xDE2HWgC9M",
       "created": "2026-12-05T15:26:12Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8843,7 +8843,7 @@
       "quote": "solana_4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
       "created": "2026-12-05T15:26:04Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8855,7 +8855,7 @@
       "quote": "solana_HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz",
       "created": "2026-12-05T15:21:52Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8867,7 +8867,7 @@
       "quote": "solana_HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz",
       "created": "2026-12-05T15:21:06Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8879,7 +8879,7 @@
       "quote": "solana_HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz",
       "created": "2026-12-05T15:20:12Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8891,7 +8891,7 @@
       "quote": "solana_XsP7xzNPvEHS1m6qfanPUGjNmdnmsLKEoNAnHjdxxyZ",
       "created": "2026-12-05T15:18:30Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8903,7 +8903,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T15:00:37Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8915,7 +8915,7 @@
       "quote": "solana_Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8",
       "created": "2026-12-05T14:52:13Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8927,7 +8927,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T14:51:05Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8939,7 +8939,7 @@
       "quote": "solana_QNTMzcEgmsTDz4wT7WPqRunJur6qWXUg4xDE2HWgC9M",
       "created": "2026-12-05T14:39:49Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8951,7 +8951,7 @@
       "quote": "solana_QNTMzcEgmsTDz4wT7WPqRunJur6qWXUg4xDE2HWgC9M",
       "created": "2026-12-05T14:36:23Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8963,7 +8963,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T14:35:05Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8975,7 +8975,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T14:34:02Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8987,7 +8987,7 @@
       "quote": "solana_QNTMzcEgmsTDz4wT7WPqRunJur6qWXUg4xDE2HWgC9M",
       "created": "2026-12-05T14:19:46Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -8999,7 +8999,7 @@
       "quote": "solana_Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
       "created": "2026-12-05T14:16:23Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -9011,7 +9011,7 @@
       "quote": "solana_3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
       "created": "2026-12-05T14:14:37Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -9023,7 +9023,7 @@
       "quote": "solana_Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8",
       "created": "2026-12-05T14:01:39Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -9035,7 +9035,7 @@
       "quote": "solana_3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
       "created": "2026-12-05T14:01:30Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -9047,7 +9047,7 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T13:45:35Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -9059,7 +9059,7 @@
       "quote": "solana_A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
       "created": "2026-12-05T13:39:34Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     },
@@ -9071,11 +9071,11 @@
       "quote": "solana_So11111111111111111111111111111111111111112",
       "created": "2026-12-05T13:36:17Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-07T00:30:03.561Z",
+      "lastChecked": "2026-12-12T00:30:02.743Z",
       "status": "tracking",
       "checkErr": "HTTP 404"
     }
   ],
-  "rechecks": 3,
-  "updatedAt": "2026-12-07T00:30:03.561Z"
+  "rechecks": 8,
+  "updatedAt": "2026-12-12T00:30:02.743Z"
 }
