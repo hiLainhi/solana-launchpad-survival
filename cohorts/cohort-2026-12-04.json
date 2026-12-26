@@ -2,8 +2,8 @@
   "created": "2026-12-04",
   "createdAt": "2026-12-06T01:25:12.4315419+08:00",
   "source": "megafilter",
-  "rechecks": 18,
-  "updatedAt": "2026-12-23T00:30:10.344Z",
+  "rechecks": 19,
+  "updatedAt": "2026-12-26T00:30:05.420Z",
   "pools": [
     {
       "address": "6EXDxgBT2bi9UwQxxLBD5xz5NmZz7h93qs8FyKyqMyHn",
@@ -13,7 +13,7 @@
       "quote": null,
       "created": "2026-12-04T23:43:42Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -25,7 +25,7 @@
       "quote": null,
       "created": "2026-12-04T21:50:11Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -37,7 +37,7 @@
       "quote": null,
       "created": "2026-12-04T21:09:51Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -48,8 +48,8 @@
       "base": null,
       "quote": null,
       "created": "2026-12-04T20:07:51Z",
-      "lastAlive": true,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastAlive": false,
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -61,7 +61,7 @@
       "quote": null,
       "created": "2026-12-04T18:53:28Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -73,7 +73,7 @@
       "quote": null,
       "created": "2026-12-04T18:35:54Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -85,7 +85,7 @@
       "quote": null,
       "created": "2026-12-04T17:21:28Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -97,7 +97,7 @@
       "quote": null,
       "created": "2026-12-04T16:52:57Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -109,7 +109,7 @@
       "quote": null,
       "created": "2026-12-04T16:13:03Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -121,7 +121,7 @@
       "quote": null,
       "created": "2026-12-04T14:28:33Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -133,7 +133,7 @@
       "quote": null,
       "created": "2026-12-04T13:27:07Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -145,7 +145,7 @@
       "quote": null,
       "created": "2026-12-04T12:00:24Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -157,7 +157,7 @@
       "quote": null,
       "created": "2026-12-04T09:53:33Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -169,7 +169,7 @@
       "quote": null,
       "created": "2026-12-04T07:46:39Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -181,7 +181,7 @@
       "quote": null,
       "created": "2026-12-04T04:37:56Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -193,7 +193,7 @@
       "quote": null,
       "created": "2026-12-04T23:29:25Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -205,7 +205,7 @@
       "quote": null,
       "created": "2026-12-04T19:22:43Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -217,7 +217,7 @@
       "quote": null,
       "created": "2026-12-04T17:03:59Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -229,7 +229,7 @@
       "quote": null,
       "created": "2026-12-04T14:41:26Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -241,7 +241,7 @@
       "quote": null,
       "created": "2026-12-04T13:02:21Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -253,7 +253,7 @@
       "quote": null,
       "created": "2026-12-04T10:16:02Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -265,7 +265,7 @@
       "quote": null,
       "created": "2026-12-04T09:54:03Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -277,7 +277,7 @@
       "quote": null,
       "created": "2026-12-04T09:12:52Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -289,7 +289,7 @@
       "quote": null,
       "created": "2026-12-04T08:47:01Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -301,7 +301,7 @@
       "quote": null,
       "created": "2026-12-04T07:15:09Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -313,7 +313,7 @@
       "quote": null,
       "created": "2026-12-04T05:39:39Z",
       "lastAlive": true,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -325,7 +325,7 @@
       "quote": null,
       "created": "2026-12-04T05:16:04Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -336,8 +336,8 @@
       "base": null,
       "quote": null,
       "created": "2026-12-04T04:05:04Z",
-      "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastAlive": true,
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -349,7 +349,7 @@
       "quote": null,
       "created": "2026-12-04T02:52:53Z",
       "lastAlive": true,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -361,7 +361,7 @@
       "quote": null,
       "created": "2026-12-04T01:46:52Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -373,7 +373,7 @@
       "quote": null,
       "created": "2026-12-04T23:27:01Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -385,7 +385,7 @@
       "quote": null,
       "created": "2026-12-04T22:36:56Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -397,7 +397,7 @@
       "quote": null,
       "created": "2026-12-04T20:30:09Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -409,7 +409,7 @@
       "quote": null,
       "created": "2026-12-04T19:55:04Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -421,7 +421,7 @@
       "quote": null,
       "created": "2026-12-04T18:44:29Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -433,7 +433,7 @@
       "quote": null,
       "created": "2026-12-04T17:33:26Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -445,7 +445,7 @@
       "quote": null,
       "created": "2026-12-04T17:23:00Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -457,7 +457,7 @@
       "quote": null,
       "created": "2026-12-04T15:42:13Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -469,7 +469,7 @@
       "quote": null,
       "created": "2026-12-04T15:35:01Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -481,7 +481,7 @@
       "quote": null,
       "created": "2026-12-04T09:33:37Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -493,7 +493,7 @@
       "quote": null,
       "created": "2026-12-04T08:18:54Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -505,7 +505,7 @@
       "quote": null,
       "created": "2026-12-04T06:38:03Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -517,7 +517,7 @@
       "quote": null,
       "created": "2026-12-04T06:09:34Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -529,7 +529,7 @@
       "quote": null,
       "created": "2026-12-04T04:40:09Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -541,7 +541,7 @@
       "quote": null,
       "created": "2026-12-04T03:34:15Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -553,7 +553,7 @@
       "quote": null,
       "created": "2026-12-04T23:56:43Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -565,7 +565,7 @@
       "quote": null,
       "created": "2026-12-04T22:45:09Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -577,7 +577,7 @@
       "quote": null,
       "created": "2026-12-04T21:23:47Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -589,7 +589,7 @@
       "quote": null,
       "created": "2026-12-04T21:02:35Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -601,7 +601,7 @@
       "quote": null,
       "created": "2026-12-04T19:00:27Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -613,7 +613,7 @@
       "quote": null,
       "created": "2026-12-04T18:11:10Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -625,7 +625,7 @@
       "quote": null,
       "created": "2026-12-04T17:46:27Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -637,7 +637,7 @@
       "quote": null,
       "created": "2026-12-04T17:33:46Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -649,7 +649,7 @@
       "quote": null,
       "created": "2026-12-04T15:07:37Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -661,7 +661,7 @@
       "quote": null,
       "created": "2026-12-04T15:07:36Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -673,7 +673,7 @@
       "quote": null,
       "created": "2026-12-04T15:07:36Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -685,7 +685,7 @@
       "quote": null,
       "created": "2026-12-04T14:31:15Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -697,7 +697,7 @@
       "quote": null,
       "created": "2026-12-04T07:55:29Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -709,7 +709,7 @@
       "quote": null,
       "created": "2026-12-04T04:36:53Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -721,7 +721,7 @@
       "quote": null,
       "created": "2026-12-04T04:22:35Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -733,7 +733,7 @@
       "quote": null,
       "created": "2026-12-04T23:50:18Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -745,7 +745,7 @@
       "quote": null,
       "created": "2026-12-04T23:50:17Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -757,7 +757,7 @@
       "quote": null,
       "created": "2026-12-04T23:50:02Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -769,7 +769,7 @@
       "quote": null,
       "created": "2026-12-04T23:49:57Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -781,7 +781,7 @@
       "quote": null,
       "created": "2026-12-04T23:47:54Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -793,7 +793,7 @@
       "quote": null,
       "created": "2026-12-04T23:42:34Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -805,7 +805,7 @@
       "quote": null,
       "created": "2026-12-04T23:41:00Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -817,7 +817,7 @@
       "quote": null,
       "created": "2026-12-04T23:39:50Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -829,7 +829,7 @@
       "quote": null,
       "created": "2026-12-04T23:37:53Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -841,7 +841,7 @@
       "quote": null,
       "created": "2026-12-04T23:36:08Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -853,7 +853,7 @@
       "quote": null,
       "created": "2026-12-04T23:35:56Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -865,7 +865,7 @@
       "quote": null,
       "created": "2026-12-04T23:57:16Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -877,7 +877,7 @@
       "quote": null,
       "created": "2026-12-04T22:03:11Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -889,7 +889,7 @@
       "quote": null,
       "created": "2026-12-04T21:20:00Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -901,7 +901,7 @@
       "quote": null,
       "created": "2026-12-04T18:52:10Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -913,7 +913,7 @@
       "quote": null,
       "created": "2026-12-04T17:02:09Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -925,7 +925,7 @@
       "quote": null,
       "created": "2026-12-04T16:02:31Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -937,7 +937,7 @@
       "quote": null,
       "created": "2026-12-04T15:28:07Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -949,7 +949,7 @@
       "quote": null,
       "created": "2026-12-04T14:40:54Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -961,7 +961,7 @@
       "quote": null,
       "created": "2026-12-04T13:13:48Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -973,7 +973,7 @@
       "quote": null,
       "created": "2026-12-04T10:58:52Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -985,7 +985,7 @@
       "quote": null,
       "created": "2026-12-04T09:20:48Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -997,7 +997,7 @@
       "quote": null,
       "created": "2026-12-04T06:22:45Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -1009,7 +1009,7 @@
       "quote": null,
       "created": "2026-12-04T05:26:13Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -1021,7 +1021,7 @@
       "quote": null,
       "created": "2026-12-04T05:26:13Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -1032,8 +1032,8 @@
       "base": null,
       "quote": null,
       "created": "2026-12-04T04:47:35Z",
-      "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastAlive": true,
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -1045,7 +1045,7 @@
       "quote": null,
       "created": "2026-12-04T23:58:13Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -1057,7 +1057,7 @@
       "quote": null,
       "created": "2026-12-04T23:28:12Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -1069,7 +1069,7 @@
       "quote": null,
       "created": "2026-12-04T22:55:07Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -1081,7 +1081,7 @@
       "quote": null,
       "created": "2026-12-04T22:11:51Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -1093,7 +1093,7 @@
       "quote": null,
       "created": "2026-12-04T17:59:05Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -1105,7 +1105,7 @@
       "quote": null,
       "created": "2026-12-04T17:46:26Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -1117,7 +1117,7 @@
       "quote": null,
       "created": "2026-12-04T17:33:42Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -1129,7 +1129,7 @@
       "quote": null,
       "created": "2026-12-04T17:18:39Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -1141,7 +1141,7 @@
       "quote": null,
       "created": "2026-12-04T15:49:05Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -1153,7 +1153,7 @@
       "quote": null,
       "created": "2026-12-04T14:13:42Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -1165,7 +1165,7 @@
       "quote": null,
       "created": "2026-12-04T13:18:47Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -1177,7 +1177,7 @@
       "quote": null,
       "created": "2026-12-04T12:55:17Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -1189,7 +1189,7 @@
       "quote": null,
       "created": "2026-12-04T10:26:10Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -1201,7 +1201,7 @@
       "quote": null,
       "created": "2026-12-04T10:00:08Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -1213,7 +1213,7 @@
       "quote": null,
       "created": "2026-12-04T06:31:42Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -1225,7 +1225,7 @@
       "quote": null,
       "created": "2026-12-04T23:03:23Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -1237,7 +1237,7 @@
       "quote": null,
       "created": "2026-12-04T22:14:04Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -1249,7 +1249,7 @@
       "quote": null,
       "created": "2026-12-04T21:50:57Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -1261,7 +1261,7 @@
       "quote": null,
       "created": "2026-12-04T21:08:56Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -1273,7 +1273,7 @@
       "quote": null,
       "created": "2026-12-04T20:25:40Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -1285,7 +1285,7 @@
       "quote": null,
       "created": "2026-12-04T19:18:32Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -1297,7 +1297,7 @@
       "quote": null,
       "created": "2026-12-04T18:04:29Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -1309,7 +1309,7 @@
       "quote": null,
       "created": "2026-12-04T17:13:15Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -1321,7 +1321,7 @@
       "quote": null,
       "created": "2026-12-04T16:35:30Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -1333,7 +1333,7 @@
       "quote": null,
       "created": "2026-12-04T15:56:39Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -1345,7 +1345,7 @@
       "quote": null,
       "created": "2026-12-04T15:22:43Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -1357,7 +1357,7 @@
       "quote": null,
       "created": "2026-12-04T14:19:14Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -1369,7 +1369,7 @@
       "quote": null,
       "created": "2026-12-04T13:21:19Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -1381,7 +1381,7 @@
       "quote": null,
       "created": "2026-12-04T12:39:06Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     },
@@ -1393,7 +1393,7 @@
       "quote": null,
       "created": "2026-12-04T11:37:03Z",
       "lastAlive": false,
-      "lastChecked": "2026-12-22T00:30:05.195Z",
+      "lastChecked": "2026-12-26T00:30:05.420Z",
       "status": "tracking",
       "checkErr": "fetch failed"
     }
